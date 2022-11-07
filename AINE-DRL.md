@@ -1,6 +1,6 @@
 Welcome to the AINE-DRL wiki!
 
-## Implemented Agent
+## Agent
 
 We provide basic deep reinforcement learning (DRL) agents. If you want to use them, it's helpful to read documentations. 
 
