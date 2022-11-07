@@ -6,9 +6,9 @@ We provide basic deep reinforcement learning (DRL) agents. If you want to use th
 
 |Agent|Source Code|
 |:---:|:---:|
-|REINFORCE|
-|A2C|
-|PPO|
+|[REINFORCE](https://github.com/DevSlem/AINE-DRL/wiki/REINFORCE)|reinforce|
+|[A2C](https://github.com/DevSlem/AINE-DRL/wiki/A2C)|a2c|
+|[PPO](https://github.com/DevSlem/AINE-DRL/wiki/PPO)|ppo|
 |DQN|
 |Double DQN|
 
