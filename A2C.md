@@ -11,6 +11,8 @@ A2C has below features:
 
 Since A2C is TD method, you don't need to wait to update parameters until an episode is terminated. You can do online and batch learning.
 
+You can see implementation details in [a2c](https://github.com/DevSlem/AINE-DRL/tree/main/aine_drl/agent/a2c).
+
 ## Configuration
 
 It has only simple hyperparameters, so you don't need to know deeply reinforcement learning.
