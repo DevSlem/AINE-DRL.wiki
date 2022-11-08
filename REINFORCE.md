@@ -12,6 +12,10 @@ REINFORCE has below features:
 
 Since REINFORCE is MC method, it computes return $G_t$ which is used to update policy parameters. It must wait to update parameters until an episode is terminated to compute return $G_t$. 
 
+REINFORCE high variance can be reduced using baseline $b(s)$. It's called **REINFORCE with Baseline**. REINFORCE agent uses $G_t - b(s)$ instead of just $G_t$, and baseline $b(s)$ is the average of returns.
+
+You can see implementation details in [reinforce](https://github.com/DevSlem/AINE-DRL/tree/main/aine_drl/agent/reinforce).
+
 ## Configuration
 
 It has only simple hyperparameters, so you don't need to know deeply reinforcement learning.
