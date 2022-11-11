@@ -6,8 +6,9 @@ A2C has below features:
 
 * policy-based
 * Temporal Difference (TD) method
+* on-policy
+* online
 * simple
-* bias, low variance
 
 Since A2C is TD method, you don't need to wait to update parameters until an episode is terminated. You can do online and batch learning.
 
