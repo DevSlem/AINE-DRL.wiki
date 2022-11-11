@@ -6,8 +6,8 @@ PPO has below features:
 
 * policy-based
 * Temporal Difference (TD) method
+* on-policy
 * online
-* batch learning
 * powerful
 * stable
 * general
