@@ -6,6 +6,8 @@ REINFORCE has below features:
 
 * policy-based
 * Monte Carlo (MC) method
+* on-policy
+* offline
 * simple
 * inefficent
 * no bias, high variance
