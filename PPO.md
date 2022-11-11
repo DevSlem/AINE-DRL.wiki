@@ -1,4 +1,4 @@
-## Overview(
+## Overview
 
 **Proximal Policy Optimization (PPO)** is one of the most powerful actor-critic methods. It can stably update policy parameters in trust region using srrogate objective function. See details in [Proximal Policy Optimization Algorithms](https://arxiv.org/abs/1707.06347).
 
