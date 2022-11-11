@@ -9,7 +9,7 @@ We provide basic deep reinforcement learning (DRL) agents. If you want to use th
 |[REINFORCE](https://github.com/DevSlem/AINE-DRL/wiki/REINFORCE)|reinforce|
 |[A2C](https://github.com/DevSlem/AINE-DRL/wiki/A2C)|a2c|
 |[PPO](https://github.com/DevSlem/AINE-DRL/wiki/PPO)|ppo|
-|Double DQN|dqn|
+|[Double DQN](https://github.com/DevSlem/AINE-DRL/wiki/Double-DQN)|dqn|
 
 We support two configuration options:
 
