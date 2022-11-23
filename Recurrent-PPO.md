@@ -2,7 +2,7 @@
 
 **Recurrent PPO** is modified **PPO** for recurrent layer like [LSTM](https://en.wikipedia.org/wiki/Long_short-term_memory), [GRU](https://en.wikipedia.org/wiki/Gated_recurrent_unit). It's especially effective to [Partially Observable Markov Decision Process (POMDP)](https://en.wikipedia.org/wiki/Partially_observable_Markov_decision_process). You can see why it's effective in [Recurrent Policy Gradients](https://people.idsia.ch/~juergen/joa2009.pdf).  
 
-Its features almost same as [Naive PPO](/PPO.md). You can see implementation details in [ppo](https://github.com/DevSlem/AINE-DRL/tree/main/aine_drl/agent/ppo).
+Its features almost same as [Naive PPO](https://github.com/DevSlem/AINE-DRL/wiki/PPO). You can see implementation details in [ppo](https://github.com/DevSlem/AINE-DRL/tree/main/aine_drl/agent/ppo).
 
 > Note that it should be improved its performance at least as I think.
 
