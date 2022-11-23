@@ -39,7 +39,7 @@ It has more complex hyperparametes. You need to understand about PPO. When you d
 |`epoch`|number of using total experiences to update parameters|
 |`mini_batch_size`|mini-batch size determines how many training steps at each epoch. The number of update at each epoch equals to integer of `num_envs` x `training_freq` / `mini_batch_size`.|
 |`gamma`|(default = `0.99`) discount factor $\gamma$|
-|`lam`|(default = `0.95`) lambda $\lambda$ which controls the balanace of GAE between bias and variance|
+|`lam`|(default = `0.95`) regularization parameter which controls the balanace of Generalized Advantage Estimation (GAE) between bias and variance|
 |`epsilon_clip`|(default = `0.2`) clipping the probability ratio $\dfrac{\pi_{\text{new}}}{\pi_{\text{old}}}$ to $[1-\epsilon, 1+\epsilon]$|
 |`value_loss_coef`|(default = `0.5`) state value loss (critic loss) multiplier|
 |`entropy_coef`|(default = `0.001`) entropy multiplier used to compute loss. It adjusts exploration/exploitation balance.|

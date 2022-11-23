@@ -32,7 +32,7 @@ It has only simple hyperparameters, so you don't need to know deeply reinforceme
 |---|---|
 |`training_freq`|training frequency which is the number of time steps to gather experiences|
 |`gamma`|(default = `0.99`) discount factor $\gamma$|
-|`lam`|(default = `0.95`) lambda $\lambda$ which controls the balanace of GAE between bias and variance|
+|`lam`|(default = `0.95`) regularization parameter which controls the balanace of Generalized Advantage Estimation (GAE) between bias and variance|
 |`value_loss_coef`|(default = `0.5`) value loss multiplier|
 |`entropy_coef`|(default = `0.001`) entropy multiplier used to compute loss. It adjusts exploration/exploitation balance.|
 |`grad_clip_max_norm`|(default = `None`) maximum norm for the gradient clipping|

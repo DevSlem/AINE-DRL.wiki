@@ -27,7 +27,7 @@ It has more complex hyperparametes. You need to understand about PPO and recurre
 |`sequence_length`|sequence length of recurrent network when training. trajectory is split by `sequence_length` unit. a value of `8` or greater are typically recommended.|
 |`num_sequences_per_step`|number of sequences per train step, which are selected randomly|
 |`gamma`|(default = `0.99`) discount factor $\gamma$|
-|`lam`|(default = `0.95`) lambda $\lambda$ which controls the balanace of GAE between bias and variance|
+|`lam`|(default = `0.95`) regularization parameter which controls the balanace of Generalized Advantage Estimation (GAE) between bias and variance|
 |`epsilon_clip`|(default = `0.2`) clipping the probability ratio $\dfrac{\pi_{\text{new}}}{\pi_{\text{old}}}$ to $[1-\epsilon, 1+\epsilon]$|
 |`value_loss_coef`|(default = `0.5`) state value loss (critic loss) multiplier|
 |`entropy_coef`|(default = `0.001`) entropy multiplier used to compute loss. It adjusts exploration/exploitation balance.|
