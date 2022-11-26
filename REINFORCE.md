@@ -37,7 +37,6 @@ It has only simple hyperparameters, so you don't need to know deeply reinforceme
 YAML example:
 
 ```yaml
-num_envs: 1
 REINFORCE:
   gamma: 0.99
   entropy_coef: 0.001
@@ -51,7 +50,6 @@ Python example:
 ```python
 import aine_drl
 
-num_envs = 1
 config = aine_drl.REINFORCEConfig(
     gamma=0.99,
     entropy_coef=0.001,
