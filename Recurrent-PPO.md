@@ -8,22 +8,14 @@ Its features almost same as [Naive PPO](https://github.com/DevSlem/AINE-DRL/wiki
 
 ## Configuration
 
-It has more complex hyperparametes. You need to understand about PPO and recurrent layer. When you don't know well about both of them, use default values.
+It has more complex hyperparameters. You need to understand about PPO and recurrent layer. When you don't know well about both of them, use default values.
 
 > Note if the setting has default value, you can skip it.
-
-### Common
-
-|Setting|Description|
-|---|---|
-|`num_envs`|number of environments where you simulate|
-
-### Recurrent PPO
 
 |Setting|Description|
 |---|---|
 |`training_freq`|training frequency which is the number of time steps to gather experiences|
-|`epoch`|number of using total experiences to update parameters|
+|`epoch`|number of using total experiences to update parameters at each training frequency|
 |`sequence_length`|sequence length of recurrent network when training. trajectory is split by `sequence_length` unit. a value of `8` or greater are typically recommended.|
 |`num_sequences_per_step`|number of sequences per train step, which are selected randomly|
 |`gamma`|(default = `0.99`) discount factor $\gamma$|
@@ -35,7 +27,21 @@ It has more complex hyperparametes. You need to understand about PPO and recurre
 
 ### Example
 
-YAML format isn't supported yet.
+YAML example:
+
+```yaml
+RecurrentPPO:
+  training_freq: 256
+  epoch: 4
+  sequence_length: 8
+  num_sequences_per_step: 16
+  gamma: 0.99
+  lam: 0.95
+  epsilon_clip: 0.2
+  value_loss_coef: 0.2
+  entropy_coef: 0.001
+  grad_clip_max_norm: 5.0
+```
 
 You can also set values in the python script.
 
@@ -44,11 +50,16 @@ Python example:
 ```python
 import aine_drl
 
-num_envs = 16
 config = aine_drl.RecurrentPPOConfig(
     training_freq=256,
     epoch=4,
     sequence_length=8,
-    num_sequences_per_step=16
+    num_sequences_per_step=16,
+    gamma=0.99,
+    lam=0.95,
+    epsilon_clip=0.2,
+    value_loss_coef=0.2,
+    entropy_coef=0.001,
+    grad_clip_max_norm=5.0
 )
 ```

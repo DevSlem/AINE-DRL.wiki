@@ -20,17 +20,11 @@ You can see implementation details in [reinforce](https://github.com/DevSlem/AIN
 
 ## Configuration
 
-It has only simple hyperparameters, so you don't need to know deeply reinforcement learning.
+It has only simple hyperparameters, so you don't need to know deeply reinforcement learning. 
+
+> REINFORCE only works when `num_envs` = `1`.
 
 > Note if the setting has default value, you can skip it.
-
-### Common
-
-|Setting|Description|
-|---|---|
-|`num_envs`|number of environments where you simulate. REINFORCE only works when `num_envs` = `1`.|
-
-### REINFORCE
 
 |Setting|Description|
 |---|---|
@@ -39,8 +33,6 @@ It has only simple hyperparameters, so you don't need to know deeply reinforceme
 |`grad_clip_max_norm`|(default = `None`) maximum norm for the gradient clipping|
 
 ### Example
-
-You can use multiple formats. AINE-DRL provides YAML format.
 
 YAML example:
 
@@ -52,9 +44,7 @@ REINFORCE:
   grad_clip_max_norm: 5.0
 ```
 
-See sample configuration in [cartpole_v1_reinforce.yaml](https://github.com/DevSlem/AINE-DRL/blob/main/config/cartpole_v1_reinforce.yaml).
-
-You can also set values in the python script.
+See sample configuration in [cartpole_v1_reinforce.yaml](https://github.com/DevSlem/AINE-DRL/blob/main/config/samples/cartpole_v1_reinforce.yaml).
 
 Python example:
 

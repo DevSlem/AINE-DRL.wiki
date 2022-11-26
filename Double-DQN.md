@@ -15,20 +15,12 @@ You can see implementation details in [dqn](https://github.com/DevSlem/AINE-DRL/
 
 > Note if the setting has default value, you can skip it.
 
-### Common
-
-|Setting|Description|
-|---|---|
-|`num_envs`|number of environments where you simulate|
-
-### Double DQN
-
 |Setting|Description|
 |---|---|
 |`training_freq`|training frequency which is the number of time steps to gather experiences|
 |`batch_size`|size of experience batch from experience replay|
 |`capacity`|number of experineces to be stored in experience replay|
-|`epoch`|number of parameters update when reached to `training_freq`|
+|`epoch`|number of parameters updates at each training frequency|
 |`gamma`|(default = `0.99`) discount factor $\gamma$|
 |`replace_freq`|(default = `None`) freqeuncy which totally replaces target network with update network
 |`polyak_ratio`|(default = `None`) smooth replace multiplier. `polyak_ratio` $p$ must be $0 < p \leq 1$
@@ -38,12 +30,9 @@ If both `replace_freq` and `polyak_ratio` are `None`, it uses `replace_freq` as 
 
 ### Example
 
-You can use multiple formats. AINE-DRL provides YAML format.
-
 YAML example:
 
 ```yaml
-num_envs: 3
 DoubleDQN:
   training_freq: 16
   batch_size: 128
@@ -55,16 +44,13 @@ DoubleDQN:
   grad_clip_max_norm: 5.0
 ```
 
-See sample configuration in [cartpole_v1_double_dqn.yaml](https://github.com/DevSlem/AINE-DRL/blob/main/config/cartpole_v1_double_dqn.yaml)
-
-You can also set values in the python script.
+See sample configuration in [cartpole_v1_double_dqn.yaml](https://github.com/DevSlem/AINE-DRL/blob/main/config/samples/cartpole_v1_double_dqn.yaml)
 
 Python example:
 
 ```python
 import aine_drl
 
-num_envs = 3
 config = aine_drl.DoubleDQNConfig(
     training_freq=16,
     batch_size=128,

@@ -20,12 +20,6 @@ It has only simple hyperparameters, so you don't need to know deeply reinforceme
 
 > Note if the setting has default value, you can skip it.
 
-### Common
-
-|Setting|Description|
-|---|---|
-|`num_envs`|number of environments where you simulate|
-
 ### A2C
 
 |Setting|Description|
@@ -38,8 +32,6 @@ It has only simple hyperparameters, so you don't need to know deeply reinforceme
 |`grad_clip_max_norm`|(default = `None`) maximum norm for the gradient clipping|
 
 ### Example
-
-You can use multiple formats. AINE-DRL provides YAML format.
 
 YAML example:
 
@@ -54,9 +46,7 @@ A2C:
   grad_clip_max_norm: 5.0
 ```
 
-See sample configuration in [cartpole_v1_a2c.yaml](https://github.com/DevSlem/AINE-DRL/blob/main/config/cartpole_v1_a2c.yaml).
-
-You can also set values in the python script.
+See sample configuration in [cartpole_v1_a2c.yaml](https://github.com/DevSlem/AINE-DRL/blob/main/config/samples/cartpole_v1_a2c.yaml).
 
 Python example:
 
