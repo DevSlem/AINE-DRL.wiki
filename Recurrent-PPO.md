@@ -57,6 +57,7 @@ config = aine_drl.RecurrentPPOConfig(
     epoch=4,
     sequence_length=8,
     num_sequences_per_step=16,
+    padding_value=0,
     gamma=0.99,
     lam=0.95,
     epsilon_clip=0.2,
