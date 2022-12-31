@@ -18,6 +18,7 @@ It has more complex hyperparameters. You need to understand about PPO and recurr
 |`epoch`|number of using total experiences to update parameters at each training frequency|
 |`sequence_length`|sequence length of recurrent network when training. trajectory is split by `sequence_length` unit. a value of `8` or greater are typically recommended.|
 |`num_sequences_per_step`|number of sequences per train step, which are selected randomly|
+|`padding_value`|(default = `0`) pad sequences to the value for the same `sequence_length`|
 |`gamma`|(default = `0.99`) discount factor $\gamma$|
 |`lam`|(default = `0.95`) regularization parameter which controls the balanace of Generalized Advantage Estimation (GAE) between bias and variance|
 |`epsilon_clip`|(default = `0.2`) clipping the probability ratio $\dfrac{\pi_{\text{new}}}{\pi_{\text{old}}}$ to $[1-\epsilon, 1+\epsilon]$|
@@ -35,6 +36,7 @@ RecurrentPPO:
   epoch: 4
   sequence_length: 8
   num_sequences_per_step: 16
+  padding_value: 0
   gamma: 0.99
   lam: 0.95
   epsilon_clip: 0.2
