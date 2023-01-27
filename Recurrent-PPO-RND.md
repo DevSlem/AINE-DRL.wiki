@@ -8,7 +8,7 @@ Its features almost same as [Recurrent PPO](https://github.com/DevSlem/AINE-DRL/
 
 ## Configuration
 
-It has a lot of complex hyperparameters. You need to understand about PPO and recurrent layer and RND. When you don't know well about both of them, use default values.
+It has a lot of complex hyperparameters. You need to understand about PPO and recurrent layer and RND. When you don't know well about them, use default values.
 
 > Note if the setting has default value, you can skip it.
 
