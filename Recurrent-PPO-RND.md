@@ -53,7 +53,9 @@ RecurrentPPORND:
   value_loss_coef: 0.2
   entropy_coef: 0.001
   exp_proportion_for_predictor: 0.25
+  pre_normalization_step: 25
   obs_norm_clip_range: [-5.0, 5.0]
+  hidden_state_norm_clip_range: [-5.0, 5.0]
   grad_clip_max_norm: 5.0
 ```
 
@@ -79,7 +81,9 @@ config = aine_drl.RecurrentPPORNDConfig(
     value_loss_coef=0.2,
     entropy_coef=0.001,
     exp_proportion_for_predictor=0.25,
+    pre_normalization_step=25,
     obs_norm_clip_range=(-5.0, 5.0),
+    hidden_state_norm_clip_range=(-5.0, 5.0),
     grad_clip_max_norm=5.0
 )
 ```
