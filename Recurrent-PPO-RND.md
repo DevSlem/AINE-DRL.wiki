@@ -38,7 +38,7 @@ It has a lot of complex hyperparameters. You need to understand about PPO and re
 YAML example:
 
 ```yaml
-RecurrentPPO:
+RecurrentPPORND:
   training_freq: 256
   epoch: 4
   sequence_length: 8
@@ -64,7 +64,7 @@ Python example:
 ```python
 import aine_drl
 
-config = aine_drl.RecurrentPPOConfig(
+config = aine_drl.RecurrentPPORNDConfig(
     training_freq=256,
     epoch=4,
     sequence_length=8,
