@@ -24,7 +24,6 @@ You can see implementation details in [dqn](https://github.com/DevSlem/AINE-DRL/
 |`gamma`|(default = `0.99`) discount factor $\gamma$|
 |`replace_freq`|(default = `None`) freqeuncy which totally replaces target network with update network
 |`polyak_ratio`|(default = `None`) smooth replace multiplier. `polyak_ratio` $p$ must be $0 < p \leq 1$
-|`grad_clip_max_norm`|(default = `None`) maximum norm for the gradient clipping|
 
 If both `replace_freq` and `polyak_ratio` are `None`, it uses `replace_freq` as `1`. If both of them are set any value, it uses `replace_freq`.
 
@@ -41,7 +40,6 @@ DoubleDQN:
   gamma: 0.99
   replace_freq: 12
   polyak_ratio: null
-  grad_clip_max_norm: 5.0
 ```
 
 See sample configuration in [cartpole_v1_double_dqn.yaml](https://github.com/DevSlem/AINE-DRL/blob/main/config/samples/cartpole_v1_double_dqn.yaml)
@@ -58,7 +56,6 @@ config = aine_drl.DoubleDQNConfig(
     epoch=3,
     gamma=0.99,
     replace_freq=12,
-    polyak_ratio=None,
-    grad_clip_max_norm=5.0
+    polyak_ratio=None
 )
 ```

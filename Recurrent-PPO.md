@@ -24,7 +24,6 @@ It has more complex hyperparameters. You need to understand about PPO and recurr
 |`epsilon_clip`|(default = `0.2`) clipping the probability ratio $\dfrac{\pi_{\text{new}}}{\pi_{\text{old}}}$ to $[1-\epsilon, 1+\epsilon]$|
 |`value_loss_coef`|(default = `0.5`) state value loss (critic loss) multiplier|
 |`entropy_coef`|(default = `0.001`) entropy multiplier used to compute loss. It adjusts exploration/exploitation balance.|
-|`grad_clip_max_norm`|(default = `None`) maximum norm for the gradient clipping|
 
 ### Example
 
@@ -42,7 +41,6 @@ RecurrentPPO:
   epsilon_clip: 0.2
   value_loss_coef: 0.2
   entropy_coef: 0.001
-  grad_clip_max_norm: 5.0
 ```
 
 You can also set values in the python script.
@@ -62,7 +60,6 @@ config = aine_drl.RecurrentPPOConfig(
     lam=0.95,
     epsilon_clip=0.2,
     value_loss_coef=0.2,
-    entropy_coef=0.001,
-    grad_clip_max_norm=5.0
+    entropy_coef=0.001
 )
 ```

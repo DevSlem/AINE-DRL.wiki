@@ -30,7 +30,6 @@ It has only simple hyperparameters, so you don't need to know deeply reinforceme
 |---|---|
 |`gamma`|(default = `0.99`) discount factor|
 |`entropy_coef`|(default = `0.001`) entropy multiplier used to compute loss. It adjusts exploration/exploitation balance.|
-|`grad_clip_max_norm`|(default = `None`) maximum norm for the gradient clipping|
 
 ### Example
 
@@ -40,7 +39,6 @@ YAML example:
 REINFORCE:
   gamma: 0.99
   entropy_coef: 0.001
-  grad_clip_max_norm: 5.0
 ```
 
 See sample configuration in [cartpole_v1_reinforce.yaml](https://github.com/DevSlem/AINE-DRL/blob/main/config/samples/cartpole_v1_reinforce.yaml).
@@ -52,7 +50,6 @@ import aine_drl
 
 config = aine_drl.REINFORCEConfig(
     gamma=0.99,
-    entropy_coef=0.001,
-    grad_clip_max_norm=5.0
+    entropy_coef=0.001
 )
 ```

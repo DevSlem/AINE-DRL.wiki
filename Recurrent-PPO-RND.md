@@ -31,7 +31,6 @@ It has a lot of complex hyperparameters. You need to understand about PPO and re
 |`pre_normalization_step`|(default = `None`) number of initial steps for initializing both observation and hidden state normalization. `None` means no normalization, so you need to set any positive integer value when you want to do.|
 |`obs_norm_clip_range`|(default = `(-5.0, 5.0)`) observation normalization clipping range (min, max)|
 |`hidden_state_norm_clip_range`|(default = `(-5.0, 5.0)`) hidden state normalization clipping range (min, max)|
-|`grad_clip_max_norm`|(default = `None`) maximum norm for the gradient clipping|
 
 ### Example
 
@@ -56,7 +55,6 @@ RecurrentPPORND:
   pre_normalization_step: 25
   obs_norm_clip_range: [-5.0, 5.0]
   hidden_state_norm_clip_range: [-5.0, 5.0]
-  grad_clip_max_norm: 5.0
 ```
 
 You can also set values in the python script.
@@ -83,7 +81,6 @@ config = aine_drl.RecurrentPPORNDConfig(
     exp_proportion_for_predictor=0.25,
     pre_normalization_step=25,
     obs_norm_clip_range=(-5.0, 5.0),
-    hidden_state_norm_clip_range=(-5.0, 5.0),
-    grad_clip_max_norm=5.0
+    hidden_state_norm_clip_range=(-5.0, 5.0)
 )
 ```

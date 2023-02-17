@@ -36,7 +36,6 @@ It has more complex hyperparametes. You need to understand about PPO. When you d
 |`epsilon_clip`|(default = `0.2`) clipping the probability ratio $\dfrac{\pi_{\text{new}}}{\pi_{\text{old}}}$ to $[1-\epsilon, 1+\epsilon]$|
 |`value_loss_coef`|(default = `0.5`) state value loss (critic loss) multiplier|
 |`entropy_coef`|(default = `0.001`) entropy multiplier used to compute loss. It adjusts exploration/exploitation balance.|
-|`grad_clip_max_norm`|(default = `None`) maximum norm for the gradient clipping|
 
 ### Example
 
@@ -53,7 +52,6 @@ PPO:
   epsilon_clip: 0.2
   value_loss_coef: 0.5
   entropy_coef: 0.001
-  grad_clip_max_norm: 5.0
 ```
 
 See sample configuration in [cartpole_v1_ppo.yaml](https://github.com/DevSlem/AINE-DRL/blob/main/config/samples/cartpole_v1_ppo.yaml).
@@ -72,7 +70,6 @@ config = aine_drl.PPOConfig(
     advantage_normalization=False,
     epsilon_clip=0.2,
     value_loss_coef=0.5,
-    entropy_coef=0.001,
-    grad_clip_max_norm=5.0
+    entropy_coef=0.001
 )
 ```
