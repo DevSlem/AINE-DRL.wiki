@@ -19,7 +19,7 @@ It has a lot of complex hyperparameters. You need to understand about PPO and re
 |`sequence_length`|sequence length of recurrent network when training. trajectory is split by `sequence_length` unit. a value of `8` or greater are typically recommended.|
 |`num_sequences_per_step`|number of sequences per train step, which are selected randomly|
 |`padding_value`|(default = `0`) pad sequences to the value for the same `sequence_length`|
-|`extrinsic_gamma`|(default = `0.99`) discount factor of extrinsic reward $\gamma_E$|
+|`extrinsic_gamma`|(default = `0.999`) discount factor of extrinsic reward $\gamma_E$|
 |`intrinsic_gamma`|(default = `0.99`) discount factor of intrinsic reward $\gamma_I$|
 |`extrinsic_adv_coef`|(default = `1.0`) multiplier to extrinsic advantage|
 |`intrinsic_adv_coef`|(default = `1.0`) multiplier to intrinsic advantage
