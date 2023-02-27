@@ -28,7 +28,7 @@ It has a lot of complex hyperparameters. You need to understand about PPO and re
 |`value_loss_coef`|(default = `0.5`) state value loss (critic loss) multiplier|
 |`entropy_coef`|(default = `0.001`) entropy multiplier used to compute loss. It adjusts exploration/exploitation balance.|
 |`exp_proportion_for_predictor`|(default = `0.25`) proportion of experience used for training predictor to keep the effective batch size|
-|`pre_normalization_step`|(default = `None`) number of initial steps for initializing both observation and hidden state normalization. `None` means no normalization, so you need to set any positive integer value when you want to do.|
+|`pre_normalization_step`|(default = `50`) number of initial steps for initializing both observation and hidden state normalization. When the value is either `null` (in YAML) or `None` (in Python), it never normalize them during training.|
 |`obs_norm_clip_range`|(default = `(-5.0, 5.0)`) observation normalization clipping range (min, max)|
 |`hidden_state_norm_clip_range`|(default = `(-5.0, 5.0)`) hidden state normalization clipping range (min, max)|
 
